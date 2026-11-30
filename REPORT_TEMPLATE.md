@@ -10,7 +10,7 @@ Export this file as a PDF named `Report_<Theme>_<LastName1>_<LastName2>.pdf` and
 
 ## 2. Links
 - Live app (Streamlit Community Cloud): https://
-- GitHub repository: [https://](https://github.com/maxdelreal/shipsmart-335)
+- GitHub repository: https://github.com/maxdelreal/shipsmart-335
 
 ## 3. Self-check result
 Paste a screenshot of `python check_project.py` (the summary lines).
