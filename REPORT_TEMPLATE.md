@@ -88,3 +88,5 @@ Why greedy's choice was worse: greedy ranks the orders by value per kg and takes
 Each student writes 2-3 sentences on what they built and tested.
 
 **Hassan Alrubai (Parts 4, 5, 6):** I wrote greedy_select, which sorts orders by value per kg using our merge sort and takes each one that still fits. I wrote dp_select, the 0/1 knapsack table that finds the best total value and walks back to find which orders were chosen. I also wrote the graph functions: bfs_reachable (with a blocked road), Dijkstra using our own MinHeap, and Kruskal's MST with union-find. I tested them with the self-check and compared greedy to DP in the app, where DP beat greedy 273 to 238 on the default 48 kg van.
+
+**Max Del Real (Parts 1,2,3,7,8):** I wrote build_index which uses a dictionary to look up orders by ID and flag duplicates, merge_sort and lower_bound for sorting and binary searches, the MinHeap class with an insertion counter for tie-breaking. I wrote kmp_search with a failure table for finding keywords in delivery notes. I also wrote both the brute force and heuristic functions for part 8 and tested every prior function mentioned with check_project.py. 
