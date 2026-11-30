@@ -9,7 +9,7 @@ Export this file as a PDF named `Report_<Theme>_<LastName1>_<LastName2>.pdf` and
 - Why we chose this project (2-3 sentences): We chose ShipSmart because package delivery is something we see in everyday life. We wanted to see how the algorithms we learned throughout the semester could be used to select packages, find efficient delivery routes, and reduce travel time.
 
 ## 2. Links
-- Live app (Streamlit Community Cloud): https://
+- Live app (Streamlit Community Cloud): https://shipsmart-335.streamlit.app
 - GitHub repository: https://github.com/maxdelreal/shipsmart-335
 
 ## 3. Self-check result
